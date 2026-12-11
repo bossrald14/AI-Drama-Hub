@@ -122,7 +122,7 @@ function readStorage<T,>(key: string, fallback: T): T {
   }
 }
 
-function getYouTubeErrorMessage(data: YouTubeSearchResponse, status: number): string {
+function getYouTubeErrorMessage(data: { error?: { message?: string; errors?: Array<{ reason?: string }> } }, status: number): string {
   const reason = data.error?.errors?.[0]?.reason ?? ''
   if (reason === 'keyInvalid' || reason === 'invalid') return 'That API key was not accepted. Check that you copied the complete key.'
   if (reason === 'quotaExceeded' || reason === 'dailyLimitExceeded') return 'The YouTube API daily search quota has been reached. Try again after the quota resets.'
