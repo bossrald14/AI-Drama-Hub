@@ -1,32 +1,35 @@
-# React + TypeScript + Vite
+# AI Drama Hub
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A dark-themed drama discovery and streaming application.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- YouTube video discovery
+- Embedded YouTube playback
+- Dailymotion search
+- Drama categories and filters
+- Favorites and watch history
+- Responsive desktop and mobile interface
 
-## React Compiler
+## Technology
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React
+- TypeScript
+- Vite
+- CSS
+- YouTube Data API v3
 
-## Expanding the Oxlint configuration
+## Development
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `tsrs` and editing `.oxlintrc.json`:
+Install dependencies with npm install.
 
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
-```
+Start the application with npm run dev.
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+Open http://localhost:5173/ in your browser.
+
+## Security
+
+Keep API credentials private.
+Never commit API keys or secrets to GitHub.
+
+AI Drama Hub - Personal development project.
