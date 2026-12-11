@@ -1,5 +1,4 @@
-
-name: Build AI Drama Hub APK
+﻿name: Build AI Drama Hub APK
 
 on:
   workflow_dispatch:
@@ -35,7 +34,6 @@ jobs:
       - name: Set up Android SDK
         uses: android-actions/setup-android@v4
 
-      
       - name: Install Android SDK 37
         shell: bash
         run: |
@@ -50,7 +48,6 @@ jobs:
             ln -s android-37.0 "$SDK_ROOT/platforms/android-37"
           fi
 
-
       - name: Install Node dependencies
         run: npm ci
 
@@ -60,8 +57,9 @@ jobs:
       - name: Synchronize Capacitor
         run: npx cap sync android
 
-           - name: Build debug APK
+      - name: Build debug APK
         working-directory: android
+        shell: bash
         run: |
           chmod +x gradlew
           ./gradlew --no-daemon assembleDebug
