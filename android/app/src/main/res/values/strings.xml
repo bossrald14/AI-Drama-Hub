@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">AI Drama Hub</string>
+    <string name="title_activity_main">AI Drama Hub</string>
+    <string name="package_name">com.bossrald14.aidramahub</string>
+    <string name="custom_url_scheme">com.bossrald14.aidramahub</string>
+</resources>
